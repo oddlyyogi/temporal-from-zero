@@ -9,3 +9,4 @@ data/
 reports/
 .DS_Store
 .env
+.film_*
