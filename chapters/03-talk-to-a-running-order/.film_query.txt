@@ -1,0 +1,76 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+Back to Workflows
+RUNNING
+order-1202
+Request Cancellation
+More Actions
+Start
+Dec 6, 2026, 9:22:09.26 PM UTC
+End
+-
+Duration
+23s 128ms
+Run ID
+01a24d3c-54ed-7dc3-a825-e7e1beb97ae0
+Workflow Type
+OrderWorkflow
+Task Queue
+orders
+History Size
+1.46 KB
+State Transitions
+6
+Workflow SDK
+
+Python 1.37.0
+Docs
+
+Timeline
+Event History
+10
+Relationships
+0
+Workers
+1
+Pending Activities
+0
+Call Stack
+Queries
+User Metadata
+Search Attributes
+Memo
+Query Type
+*
+Query Arg
+
+
+Single JSON payload supported.
+Refresh Query
+JSON Formatting
+⌄
+{
+  "address": "12 Elm Street",
+  "approved_by": null,
+  "order_id": "1202",
+  "stage": "awaiting approval"
+}

@@ -1,0 +1,660 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+Back to Workflows
+FAILED
+order-1107
+Reset
+More Actions
+Start
+Dec 6, 2026, 7:32:04.20 PM UTC
+End
+Dec 6, 2026, 7:32:08.41 PM UTC
+Duration
+4s 208ms
+Run ID
+01a24cd7-8beb-7382-a393-faf7279bae15
+Workflow Type
+OrderWorkflow
+Task Queue
+orders
+History Size
+12.14 KB
+State Transitions
+25
+Workflow SDK
+
+Python 1.37.0
+Docs
+
+Timeline
+Event History
+41
+Relationships
+0
+Workers
+8
+Pending Activities
+0
+Call Stack
+Queries
+User Metadata
+Search Attributes
+Memo
+Input
+{"address":"12 Elm Street","amount_cents":4999,"card":"tok_visa","email":"sam@example.com","order_id":"1107","qty":1,"sku":"LAMP-01"}
+Result
+{"type":"workflowExecutionFailedEventAttributes","failure":{"message":"order 1107: ServiceDown: carrier API is down","stackTrace":" File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_workflow_instance.py\", line 2921, in _run_top_level_workflow_function\n await coro\n\n File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_workflow_instance.py\", line 1238, in run_workflow\n result = await self._inbound.execute_workflow(input)\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_workflow_instance.py\", line 3332, in execute_workflow\n return await input.run_fn(*args)\n ^^^^^^^^^^^^^^^^^^^^^^^^^\n\n File \"~/temporal-from-zero/orderflow/workflows.py\", line 48, in run\n raise ApplicationError(\n f\"order {order.order_id}: {reason}\"\n ) from err\n","cause":{"message":"Activity task failed","cause":{"message":"carrier API is down","stackTrace":" File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_activity.py\", line 407, in _handle_start_activity_task\n result = await self._execute_activity(\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ...<6 lines>...\n )\n ^\n\n File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_activity.py\", line 748, in _execute_activity\n return await impl.execute_activity(input)\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_activity.py\", line 952, in execute_activity\n return await loop.run_in_executor(input.executor, func, *args)\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n File \"<python>/lib/python3.14/concurrent/futures/thread.py\", line 86, in run\n result = ctx.run(self.task)\n\n File \"<python>/lib/python3.14/concurrent/futures/thread.py\", line 73, in run\n return fn(*args, **kwargs)\n\n File \"~/temporal-from-zero/.venv/lib/python3.14/site-packages/temporalio/worker/_activity.py\", line 1019, in _execute_sync_activity\n return fn(*args)\n\n File \"~/temporal-from-zero/orderflow/activities.py\", line 33, in ship_order\n return services.ship(order.order_id, order.address)\n ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n File \"~/temporal-from-zero/shop/services.py\", line 88, in ship\n raise ServiceDown(\"carrier API is down\")\n","applicationFailureInfo":{"type":"ServiceDown"}},"activityFailureInfo":{"scheduledEventId":"17","startedEventId":"18","identity":"21431@dev-machine","activityType":{"name":"ship_order"},"activityId":"3","retryState":"RETRY_STATE_MAXIMUM_ATTEMPTS_REACHED"}},"applicationFailureInfo":{}},"retryState":"RETRY_STATE_RETRY_POLICY_NOT_SET","workflowTaskCompletedEventId":"40"}
+Event History
+All
+Compact
+JSON
+Descending
+Filter
+Auto Refresh Off
+Download
+Event ID
+	
+Timestamp
+	
+Event Type
+	
+Details
+
+
+41
+	
+Dec 6, 2026, 7:32:08.41 PM UTC
+	
+
+Workflow Execution Failed
+
+	
+
+Failure Message
+
+order 1107: ServiceDown: carrier API is down
+
+
+40
+	
+Dec 6, 2026, 7:32:08.41 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+39
+	
+Dec 6, 2026, 7:32:08.39 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+9226
+
+
+38
+	
+Dec 6, 2026, 7:32:08.39 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+37
+	
+Dec 6, 2026, 7:32:08.39 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+36
+	
+Dec 6, 2026, 7:32:08.38 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+35
+	
+Dec 6, 2026, 7:32:08.38 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+send_email
+
+
+34
+	
+Dec 6, 2026, 7:32:08.38 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+33
+	
+Dec 6, 2026, 7:32:08.37 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+8322
+
+
+32
+	
+Dec 6, 2026, 7:32:08.37 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+31
+	
+Dec 6, 2026, 7:32:08.37 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+30
+	
+Dec 6, 2026, 7:32:08.35 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+29
+	
+Dec 6, 2026, 7:32:08.35 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+release_stock
+
+
+28
+	
+Dec 6, 2026, 7:32:08.35 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+27
+	
+Dec 6, 2026, 7:32:08.34 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+7494
+
+
+26
+	
+Dec 6, 2026, 7:32:08.34 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+25
+	
+Dec 6, 2026, 7:32:08.34 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+24
+	
+Dec 6, 2026, 7:32:08.34 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+23
+	
+Dec 6, 2026, 7:32:08.34 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+refund_payment
+
+
+22
+	
+Dec 6, 2026, 7:32:08.33 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+21
+	
+Dec 6, 2026, 7:32:08.33 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+6623
+
+
+20
+	
+Dec 6, 2026, 7:32:08.32 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+19
+	
+Dec 6, 2026, 7:32:08.32 PM UTC
+	
+
+Activity Task Failed
+
+	
+
+Failure Message
+
+carrier API is down
+
+
+18
+	
+Dec 6, 2026, 7:32:08.31 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+3
+
+
+17
+	
+Dec 6, 2026, 7:32:05.27 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+ship_order
+
+
+16
+	
+Dec 6, 2026, 7:32:05.27 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+15
+	
+Dec 6, 2026, 7:32:05.27 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+2108
+
+
+14
+	
+Dec 6, 2026, 7:32:05.26 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+13
+	
+Dec 6, 2026, 7:32:05.26 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+"pay_c604581d"
+
+
+12
+	
+Dec 6, 2026, 7:32:04.75 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+11
+	
+Dec 6, 2026, 7:32:04.75 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+charge_card
+
+
+10
+	
+Dec 6, 2026, 7:32:04.75 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+9
+	
+Dec 6, 2026, 7:32:04.75 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+1253
+
+
+8
+	
+Dec 6, 2026, 7:32:04.74 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21431@dev-machine-56417990289b44ad8f188ba91eb918a7
+
+
+7
+	
+Dec 6, 2026, 7:32:04.74 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+6
+	
+Dec 6, 2026, 7:32:04.22 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+5
+	
+Dec 6, 2026, 7:32:04.22 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+reserve_stock
+
+
+4
+	
+Dec 6, 2026, 7:32:04.22 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21431@dev-machine
+
+
+3
+	
+Dec 6, 2026, 7:32:04.21 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+398
+
+
+2
+	
+Dec 6, 2026, 7:32:04.20 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+orders
+
+
+1
+	
+Dec 6, 2026, 7:32:04.20 PM UTC
+	
+
+Workflow Execution Started
+
+	
+
+Workflow Type Name
+
+OrderWorkflow
+Per Page
+100
+250
+500
+1000
+1

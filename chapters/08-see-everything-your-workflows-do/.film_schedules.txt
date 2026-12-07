@@ -1,0 +1,88 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+2
+Schedules
+Refresh
+
+Dec 6, 2026, 10:21:27.33 PM UTC
+
+Create Schedule
+All
+Paused
+Saved Views
+0
+/
+50
+Add Filter
+Schedules
+Status
+	
+Schedule ID
+	
+Workflow Type
+	
+Recent Runs
+	
+Upcoming Runs
+	
+Schedule Spec
+
+
+RUNNING
+	demo-report	SalesReportWorkflow		
+Dec 6, 2026, 10:21:40.00 PM UTC
+Dec 6, 2026, 10:22:00.00 PM UTC
+Dec 6, 2026, 10:22:20.00 PM UTC
+Dec 6, 2026, 10:22:40.00 PM UTC
+Dec 6, 2026, 10:23:00.00 PM UTC
+	
+Every 20 second(s) offset by 0 second(s)
+
+Timezone UTC
+
+
+
+RUNNING
+	nightly-sales	SalesReportWorkflow	
+
+Dec 6, 2026, 10:20:47.11 PM UTC
+
+	
+Dec 7, 2026, 2:00:00.00 AM UTC
+Dec 8, 2026, 2:00:00.00 AM UTC
+Dec 9, 2026, 2:00:00.00 AM UTC
+Dec 10, 2026, 2:00:00.00 AM UTC
+Dec 11, 2026, 2:00:00.00 AM UTC
+	
+At 02:00 every day
+
+Timezone UTC
+
+Per Page
+100
+250
+500
+1000
+
+1–2
+
+of 2

@@ -1,0 +1,451 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+Back to Workflows
+RUNNING
+order-1601
+Request Cancellation
+More Actions
+Start
+Dec 6, 2026, 9:38:01.58 PM UTC
+End
+-
+Duration
+38s 75ms
+Run ID
+01a24d4a-dcf0-7b2f-8d91-f0199edb7b20
+Workflow Type
+OrderWorkflow
+Task Queue
+orders
+History Size
+3.83 KB
+State Transitions
+18
+Workflow SDK
+
+Python 1.37.0
+Docs
+
+Timeline
+Event History
+25
+Relationships
+1
+Workers
+1
+Pending Activities
+0
+Call Stack
+Queries
+User Metadata
+Search Attributes
+Memo
+Input
+{"order_id":"1601","email":"sam@example.com","sku":"LAMP-01","qty":1,"amount_cents":4999,"card":"tok_visa","address":"12 Elm Street","day_seconds":1000}
+Result
+Results will appear upon completion.
+
+Non Deterministic Error
+
+A non-deterministic error has caused the Workflow Task to fail. This usually means the workflow code has a non-backward compatible change without a proper versioning branch.
+
+Learn more about deterministic constraints .
+
+25
+Workflow Task Failed
+Dec 6, 2026, 9:38:28.16 PM UTC
+Failure
+[TMPRL1100] Nondeterminism error: Activity machine does not handle this event: HistoryEvent(id: 17, StartChildWorkflowExecutionInitiated)
+
+Pending Workflow Task
+
+Event History
+All
+Compact
+JSON
+Descending
+Filter
+Auto Refresh On
+Download
+Event ID
+	
+Timestamp
+	
+Event Type
+	
+Details
+
+
+25
+	
+Dec 6, 2026, 9:38:28.16 PM UTC
+	
+
+Workflow Task Failed
+
+	
+
+Failure Message
+
+[TMPRL1100] Nondeterminism error: Activity machine does not handle this event: HistoryEvent(id: 17, StartChildWorkflowExecutionInitiated)
+
+
+24
+	
+Dec 6, 2026, 9:38:28.09 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+3585
+
+
+23
+	
+Dec 6, 2026, 9:38:28.07 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+39872@dev-machine-4804162eaa954b17a67f497f05f759ba
+
+
+22
+	
+Dec 6, 2026, 9:38:28.07 PM UTC
+	
+
+Child Workflow Execution Completed
+
+	
+
+Workflow Type Name
+
+ParcelWorkflow
+
+
+21
+	
+Dec 6, 2026, 9:38:02.78 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+39872@dev-machine
+
+
+20
+	
+Dec 6, 2026, 9:38:02.74 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+3023
+
+
+19
+	
+Dec 6, 2026, 9:38:02.74 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+39872@dev-machine-4804162eaa954b17a67f497f05f759ba
+
+
+18
+	
+Dec 6, 2026, 9:38:02.74 PM UTC
+	
+
+Child Workflow Execution Started
+
+	
+
+Workflow Type Name
+
+ParcelWorkflow
+
+
+17
+	
+Dec 6, 2026, 9:38:02.73 PM UTC
+	
+
+Start Child Workflow Execution Initiated
+
+	
+
+Workflow Type Name
+
+ParcelWorkflow
+
+
+16
+	
+Dec 6, 2026, 9:38:02.73 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+39872@dev-machine
+
+
+15
+	
+Dec 6, 2026, 9:38:02.72 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+2231
+
+
+14
+	
+Dec 6, 2026, 9:38:02.71 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+39872@dev-machine-4804162eaa954b17a67f497f05f759ba
+
+
+13
+	
+Dec 6, 2026, 9:38:02.71 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+"pay_31b23412"
+
+
+12
+	
+Dec 6, 2026, 9:38:02.19 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+11
+	
+Dec 6, 2026, 9:38:02.19 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+charge_card
+
+
+10
+	
+Dec 6, 2026, 9:38:02.19 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+39872@dev-machine
+
+
+9
+	
+Dec 6, 2026, 9:38:02.18 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+1343
+
+
+8
+	
+Dec 6, 2026, 9:38:02.18 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+39872@dev-machine-4804162eaa954b17a67f497f05f759ba
+
+
+7
+	
+Dec 6, 2026, 9:38:02.18 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+6
+	
+Dec 6, 2026, 9:38:01.66 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+5
+	
+Dec 6, 2026, 9:38:01.66 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+reserve_stock
+
+
+4
+	
+Dec 6, 2026, 9:38:01.66 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+39872@dev-machine
+
+
+3
+	
+Dec 6, 2026, 9:38:01.60 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+450
+
+
+2
+	
+Dec 6, 2026, 9:38:01.58 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+orders
+
+
+1
+	
+Dec 6, 2026, 9:38:01.58 PM UTC
+	
+
+Workflow Execution Started
+
+	
+
+Workflow Type Name
+
+OrderWorkflow
+Per Page
+100
+250
+500
+1000
+1

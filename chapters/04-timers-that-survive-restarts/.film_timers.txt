@@ -1,0 +1,735 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+Back to Workflows
+COMPLETED
+order-1302
+Reset
+More Actions
+Start
+Dec 6, 2026, 8:10:26.64 PM UTC
+End
+Dec 6, 2026, 8:10:50.63 PM UTC
+Duration
+23s 993ms
+Run ID
+01a24cfa-add1-7e86-a4e1-f0a09f280764
+Workflow Type
+OrderWorkflow
+Task Queue
+orders
+History Size
+5.73 KB
+State Transitions
+24
+Workflow SDK
+
+Python 1.37.0
+Docs
+
+Timeline
+Event History
+46
+Relationships
+0
+Workers
+Pending Activities
+0
+Call Stack
+Queries
+User Metadata
+Search Attributes
+Memo
+Input
+{"address":"12 Elm Street","amount_cents":4999,"card":"invoice","day_seconds":8,"email":"sam@example.com","order_id":"1302","qty":1,"sku":"LAMP-01"}
+Result
+"order 1302 placed 20:10:26: paid bank-7731, shipped trk_4a0f8e44, delivered"
+Event History
+All
+Compact
+JSON
+Descending
+Filter
+Auto Refresh Off
+Download
+Event ID
+	
+Timestamp
+	
+Event Type
+	
+Details
+
+
+46
+	
+Dec 6, 2026, 8:10:50.63 PM UTC
+	
+
+Workflow Execution Completed
+
+	
+
+Result
+
+"order 1302 placed 20:10:26: paid bank-7731, shipped trk_4a0
+
+
+45
+	
+Dec 6, 2026, 8:10:50.63 PM UTC
+	
+
+Timer Canceled
+
+	
+
+Identity
+
+27185@dev-machine
+
+Summary
+
+
+
+44
+	
+Dec 6, 2026, 8:10:50.63 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+43
+	
+Dec 6, 2026, 8:10:50.60 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+5388
+
+
+42
+	
+Dec 6, 2026, 8:10:50.59 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+41
+	
+Dec 6, 2026, 8:10:50.59 PM UTC
+	
+
+Workflow Execution Signaled
+
+	
+
+Signal Name
+
+delivered
+
+
+40
+	
+Dec 6, 2026, 8:10:46.22 PM UTC
+	
+
+Timer Started
+
+	
+
+Start To Fire Timeout
+
+40 seconds
+
+Summary
+
+
+
+39
+	
+Dec 6, 2026, 8:10:46.22 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+38
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+4883
+
+
+37
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+36
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+35
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+34
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+send_email
+
+
+33
+	
+Dec 6, 2026, 8:10:46.21 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+32
+	
+Dec 6, 2026, 8:10:46.20 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+3997
+
+
+31
+	
+Dec 6, 2026, 8:10:46.19 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+30
+	
+Dec 6, 2026, 8:10:46.19 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+"trk_4a0f8e44"
+
+
+29
+	
+Dec 6, 2026, 8:10:42.15 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+28
+	
+Dec 6, 2026, 8:10:42.15 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+ship_order
+
+
+27
+	
+Dec 6, 2026, 8:10:42.15 PM UTC
+	
+
+Timer Canceled
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+26
+	
+Dec 6, 2026, 8:10:42.15 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+25
+	
+Dec 6, 2026, 8:10:42.04 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+3084
+
+
+24
+	
+Dec 6, 2026, 8:10:42.00 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+23
+	
+Dec 6, 2026, 8:10:42.00 PM UTC
+	
+
+Workflow Execution Signaled
+
+	
+
+Signal Name
+
+paid
+
+
+22
+	
+Dec 6, 2026, 8:10:35.58 PM UTC
+	
+
+Timer Started
+
+	
+
+Start To Fire Timeout
+
+8 seconds
+
+
+21
+	
+Dec 6, 2026, 8:10:35.58 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+20
+	
+Dec 6, 2026, 8:10:35.54 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+2594
+
+
+19
+	
+Dec 6, 2026, 8:10:35.53 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+18
+	
+Dec 6, 2026, 8:10:35.53 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+17
+	
+Dec 6, 2026, 8:10:35.50 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+16
+	
+Dec 6, 2026, 8:10:35.50 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+send_email
+
+
+15
+	
+Dec 6, 2026, 8:10:35.50 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+14
+	
+Dec 6, 2026, 8:10:35.35 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+1693
+
+
+13
+	
+Dec 6, 2026, 8:10:35.22 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+12
+	
+Dec 6, 2026, 8:10:35.22 PM UTC
+	
+
+Timer Fired
+
+	
+
+Timer ID
+
+1
+
+
+11
+	
+Dec 6, 2026, 8:10:27.20 PM UTC
+	
+
+Timer Started
+
+	
+
+Start To Fire Timeout
+
+8 seconds
+
+
+10
+	
+Dec 6, 2026, 8:10:27.20 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+9
+	
+Dec 6, 2026, 8:10:27.20 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+1288
+
+
+8
+	
+Dec 6, 2026, 8:10:27.19 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+27185@dev-machine-b4413e23a0414763aa9790848e589378
+
+
+7
+	
+Dec 6, 2026, 8:10:27.19 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+6
+	
+Dec 6, 2026, 8:10:26.67 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+5
+	
+Dec 6, 2026, 8:10:26.67 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+reserve_stock
+
+
+4
+	
+Dec 6, 2026, 8:10:26.67 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+27185@dev-machine
+
+
+3
+	
+Dec 6, 2026, 8:10:26.65 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+415
+
+
+2
+	
+Dec 6, 2026, 8:10:26.64 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+orders
+
+
+1
+	
+Dec 6, 2026, 8:10:26.64 PM UTC
+	
+
+Workflow Execution Started
+
+	
+
+Workflow Type Name
+
+OrderWorkflow
+Per Page
+100
+250
+500
+1000
+1

@@ -1,0 +1,65 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+0
+Workflows
+Refresh
+
+Dec 6, 2026, 7:24:57.93 PM UTC
+
+Start Workflow
+All
+Failures
+0
+Running
+Parent
+Scheduled
+Today
+Last 1h
+Saved Views
+0
+/
+50
+Add Filter
+Workflows
+	
+Status
+	
+Workflow ID
+	
+Run ID
+	
+Type
+	
+Start
+	
+End
+No Workflows running in this Namespace
+
+You can populate the Web UI with sample Workflows. You can find a complete list of executable code samples at github.com/temporalio .
+
+samples-go
+samples-java
+samples-typescript
+samples-python
+samples-dotnet
+samples-php
+samples-ruby

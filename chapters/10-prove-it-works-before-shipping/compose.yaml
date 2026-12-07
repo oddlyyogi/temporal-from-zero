@@ -1,0 +1,35 @@
+services:
+  temporal:
+    image: temporalio/temporal:1.10.1
+    command: >
+      server start-dev --ip 0.0.0.0 --namespace payments
+      --search-attribute LoyaltyPoints=Int
+      --search-attribute LoyaltyTier=Keyword
+    ports: ["7233:7233"]
+  setup:
+    image: temporalio/temporal:1.10.1
+    environment: [TEMPORAL_ADDRESS=temporal:7233]
+    command: >
+      operator nexus endpoint create --name payments-endpoint
+      --target-namespace payments --target-task-queue payments
+    restart: on-failure
+  orders:
+    build: .
+    command: ["python", "-m", "orderflow.worker", "5.0"]
+    environment: [TEMPORAL_ADDRESS=temporal:7233]
+    volumes: ["./data:/app/data"]
+    restart: on-failure
+  warehouse:
+    build: .
+    command: ["python", "-m", "orderflow.warehouse"]
+    environment: [TEMPORAL_ADDRESS=temporal:7233]
+    volumes: ["./data:/app/data"]
+    restart: on-failure
+  payments:
+    build: .
+    command: ["python", "-m", "paymentsvc.worker"]
+    environment:
+      - TEMPORAL_ADDRESS=temporal:7233
+      - TEMPORAL_NAMESPACE=payments
+    volumes: ["./data:/app/data"]
+    restart: on-failure

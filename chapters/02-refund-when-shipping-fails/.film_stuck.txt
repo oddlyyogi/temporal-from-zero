@@ -1,0 +1,255 @@
+Skip to Main Content
+
+Web UI
+
+Namespaces
+Workflows
+Standalone Activities
+Standalone Nexus Operations
+Schedules
+Agents
+Batch
+Workers
+Nexus
+Archive
+Import
+Docs
+Feedback
+Version
+2.56.4
+Select a Namespace
+local
+Back to Workflows
+RUNNING
+order-1102
+Request Cancellation
+More Actions
+Start
+Dec 6, 2026, 7:30:01.99 PM UTC
+End
+-
+Duration
+12s 831ms
+Run ID
+01a24cd5-ae89-72fd-a646-20b8621d0192
+Workflow Type
+OrderWorkflow
+Task Queue
+orders
+History Size
+1.72 KB
+State Transitions
+13
+Workflow SDK
+
+Python 1.37.0
+Docs
+
+Timeline
+Event History
+11
+Relationships
+0
+Workers
+1
+Pending Activities
+1
+Call Stack
+Queries
+User Metadata
+Search Attributes
+Memo
+Input
+{"address":"12 Elm Street","amount_cents":4999,"card":"tok_declined","email":"sam@example.com","order_id":"1102","qty":1,"sku":"LAMP-01"}
+Result
+Results will appear upon completion.
+Event History
+All
+Compact
+JSON
+Descending
+Filter
+Auto Refresh On
+Download
+11 new events loaded
+Event ID
+	
+Timestamp
+	
+Event Type
+	
+Details
+
+11	
+Dec 6, 2026, 7:30:02.60 PM UTC
+	
+
+Pending Activity
+
+	
+ATTEMPT 5 / ∞
+NEXT RETRY 5S
+
+Activity Type
+
+charge_card
+
+
+11
+	
+Dec 6, 2026, 7:30:02.60 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+charge_card
+
+
+10
+	
+Dec 6, 2026, 7:30:02.60 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21033@dev-machine
+
+
+9
+	
+Dec 6, 2026, 7:30:02.59 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+1263
+
+
+8
+	
+Dec 6, 2026, 7:30:02.58 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+21033@dev-machine-0b095ac653ad4c43b44fa79178ddcd4e
+
+
+7
+	
+Dec 6, 2026, 7:30:02.58 PM UTC
+	
+
+Activity Task Completed
+
+	
+
+Result
+
+{"metadata":{"encoding":"YmluYXJ5L251bGw="}}
+
+
+6
+	
+Dec 6, 2026, 7:30:02.07 PM UTC
+	
+
+Activity Task Started
+
+	
+
+Attempt
+
+1
+
+
+5
+	
+Dec 6, 2026, 7:30:02.07 PM UTC
+	
+
+Activity Task Scheduled
+
+	
+
+Activity Type
+
+reserve_stock
+
+
+4
+	
+Dec 6, 2026, 7:30:02.07 PM UTC
+	
+
+Workflow Task Completed
+
+	
+
+Identity
+
+21033@dev-machine
+
+
+3
+	
+Dec 6, 2026, 7:30:02.03 PM UTC
+	
+
+Workflow Task Started
+
+	
+
+History Size Bytes
+
+404
+
+
+2
+	
+Dec 6, 2026, 7:30:01.99 PM UTC
+	
+
+Workflow Task Scheduled
+
+	
+
+Task Queue Name
+
+orders
+
+
+1
+	
+Dec 6, 2026, 7:30:01.99 PM UTC
+	
+
+Workflow Execution Started
+
+	
+
+Workflow Type Name
+
+OrderWorkflow
+Per Page
+100
+250
+500
+1000
+1
